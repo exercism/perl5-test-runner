@@ -1,4 +1,4 @@
-FROM perl:5.44.0-slim-bookworm@sha256:a1efec189dae6912af5acbeb897ae171424ad007021cb4d14fe527150b826224
+FROM perl:5.44.0-slim-bookworm@sha256:a2612111a7bb774344e7ae847bcd4d7c39e58335866e217f7bb5363d58d4c4f4
 
 # expect-dev - provides `unbuffer`
 RUN apt-get update && \
